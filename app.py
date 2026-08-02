@@ -142,7 +142,7 @@ if submit_button:
                 ۴. **اقدامات فوری اورژانسی**: دستورات بالینی اولیه (مانند گرفتن رگ، مونیتورینگ، اکسیژن، نیتروگلیسیرین، آسپرین و...).
                 """
                 
-                model = genai.GenerativeModel("gemini-1.5-flash")
+                model = genai.GenerativeModel('gemini-3.6-flash')
                 response = model.generate_content([prompt, image])
                 
                 st.success("✅ تحلیل بالینی و سطح تریاژ ESI با موفقیت تعیین شد:")
