@@ -1,8 +1,0 @@
-{
-  "app": "heart-triage",
-  "port": 8501,
-  "build": {
-    "location": "iran"
-  },
-  "disks": []
-}
